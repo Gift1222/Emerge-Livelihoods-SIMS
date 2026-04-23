@@ -1,0 +1,47 @@
+/* Emerge Livelihoods Brand Colors */
+:root {
+  /* Brand Colors */
+  --brand-teal: #4C808A;
+  --brand-dark-blue: #3B4167;
+  --brand-teal-light: #6B9FA9;
+  --brand-teal-dark: #3A6570;
+  --brand-blue-light: #4E5480;
+  --brand-blue-dark: #2C3150;
+
+  /* Emerge Livelihoods Color Palette */
+  --emerge-primary: #4C808A;      /* Teal - Primary brand color */
+  --emerge-secondary: #3B4167;    /* Dark Blue - Secondary brand color */
+  --emerge-accent: #6B9FA9;       /* Light Teal - Accents */
+  --emerge-dark: #2C3150;         /* Darker Blue - Text */
+  --emerge-light: #E8F1F3;        /* Light background */
+}
+
+/* Apply Verdana font globally */
+body,
+html {
+  font-family: Verdana, Geneva, Tahoma, sans-serif !important;
+}
+
+h1, h2, h3, h4, h5, h6,
+button, input, select, textarea,
+label, p, span, div {
+  font-family: Verdana, Geneva, Tahoma, sans-serif !important;
+}
+
+/* Update focus rings to use brand color */
+input:focus,
+select:focus,
+textarea:focus,
+button:focus-visible {
+  outline: 2px solid #4C808A !important;
+  outline-offset: 2px !important;
+}
+
+/* Link colors */
+a {
+  color: #4C808A;
+}
+
+a:hover {
+  color: #3A6570;
+}
